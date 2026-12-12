@@ -76,7 +76,7 @@
     "husky": "^8.0.3",
     "lint-staged": "^17.7.0",
     "msw": "^3.0.8",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typedoc": "^0.28.20",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
